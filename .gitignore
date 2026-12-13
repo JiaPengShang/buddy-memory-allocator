@@ -1,0 +1,10 @@
+benchmark
+benchmark.exe
+test_buddy
+test_buddy.exe
+*.o
+*.out
+*.dSYM/
+.vscode/
+.idea/
+.DS_Store
